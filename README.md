@@ -104,7 +104,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 🧑‍💻 Author
 
-* **Your Name** – *Initial Work & Maintenance* – [@YOUR_USERNAME](https://facebook.com/pk.the.lucifer)
+* **Foysal Islam** – *Initial Work & Maintenance* – [@FACEBOOK](https://facebook.com/pk.the.lucifer)
 
 ---
 
