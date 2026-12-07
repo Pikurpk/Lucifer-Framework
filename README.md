@@ -1,13 +1,13 @@
 <div align="center">
 
 ```text
-      / _/ ____/ | ____
-     / \ ___ / _ _ __ \ __/ __
-    \ _\ ( <> ) | /| | \ /
-     _ /_/|| || _ >
-         / /
+  / _/ ____/ | ____
+ / \ ___ / _ _ __ \ __/ __
+ \ _\ ( <> ) | /| | \ /
+  _ /_/|| || _ >
+      / /
 
-██╗     ██╗   ██╗ ██████╗██╗███████╗███████╗██████╗ 
+██╗     ██╗   ██╗ ██████╗██╗███████╗███████╗██████╗
 ██║     ██║   ██║██╔════╝██║██╔════╝██╔════╝██╔══██╗
 ██║     ██║   ██║██║     ██║█████╗  █████╗  ██████╔╝
 ██║     ██║   ██║██║     ██║██╔══╝  ██╔══╝  ██╔══██╗
@@ -15,13 +15,11 @@
 ╚══════╝ ╚═════╝  ╚═════╝╚═╝╚═╝     ╚══════╝╚═╝  ╚═╝
 ```
 
-# ⚡ LUCIFER v3.0 - Mobile & Desktop Penetration Testing Framework
+### `╔══════════════════════════════════════════════════╗`
+### `║  LUCIFER v3.0 | 47 MODULES - 32 PAYLOADS - 0 LIMITS ║`
+### `╚══════════════════════════════════════════════════╝`
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Termux%20%7C%20Linux%20%7C%20Windows-success?style=for-the-badge)]()
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
-**LUCIFER** is a powerful, all-in-one Python-based CLI penetration testing and security assessment framework. Designed for security researchers, penetration testers, and ethical hackers to perform reconnaissance, web vulnerability scanning, network auditing, and payload generation seamlessly on both mobile (Termux) and desktop environments.
+> **Authorized Security Testing & Educational Use Only.**
 
 </div>
 
